@@ -1,10 +1,10 @@
 # targets
 - [fast-json-patch@1.1.1](https://github.com/Starcounter-Jack/JSON-Patch)
 - [json-patch@0.5.0](https://github.com/bruth/jsonpatch-js)
-- [jonpatch@3.0.1](https://github.com/dharmafly/jsonpatch.js)
+- [jsonpatch@3.0.1](https://github.com/dharmafly/jsonpatch.js)
 - [jiff@0.7.3](https://github.com/cujojs/jiff)
 - [json8-patch@0.4.0](https://github.com/json8/patch)
-- [rfc@1.2.2](https://github.com/chbrown/rfc6902)
+- [rfc6902@1.2.2](https://github.com/chbrown/rfc6902)
 - **[json-patch-touch](https://github.com/mohayonao/json-touch-patch)**
 
 # test case
