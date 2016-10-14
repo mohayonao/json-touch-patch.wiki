@@ -1,5 +1,3 @@
-_updated: 2016-10-15_
-
 # targets
 - [fast-json-patch@1.1.1](https://github.com/Starcounter-Jack/JSON-Patch)
 - [json-patch@0.5.0](https://github.com/bruth/jsonpatch-js)
@@ -16,6 +14,9 @@ _updated: 2016-10-15_
 - https://github.com/mohayonao/json-touch-patch/tree/master/assets/benchmark
 
 # result
+
+_updated: 2016-10-15_
+
 ```
 # A-1-add-object.js
 [A] fast-json-patch    x  2,785,366 ops/sec ±0.76% (86 runs sampled)
